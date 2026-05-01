@@ -1,0 +1,20 @@
+{
+  "ads_enabled": true,
+  "primary_network": "admob",
+  "secondary_network": "unity",
+  "admob_ids": {
+    "banner": "ca-app-pub-3940256099942544~3347511713", 
+    "interstitial": "ca-app-pub-3940256099942544/1033173712",
+    "rewarded": "ca-app-pub-3940256099942544/5224354917"
+  },
+  "unity_ids": {
+    "game_id": "1234567",
+    "banner": "Banner_Android",
+    "interstitial": "Interstitial_Android",
+    "rewarded": "Rewarded_Android"
+  },
+  "cooldowns": {
+    "interstitial_cooldown_sec": 60,
+    "rewarded_cooldown_sec": 30
+  }
+}
